@@ -1,0 +1,26 @@
+# API and server
+fastapi==0.162.0
+uvicorn==0.54.0
+pydantic==2.14.2
+python-dotenv==1.2.4
+
+# Machine Learning and data processing
+scikit-learn==1.7.2
+pandas==2.3.3
+numpy==2.2.6
+scipy==1.15.3
+
+# Model serialization and loading
+mlflow==3.18.0
+skops==0.16.0
+joblib==1.5.3
+cloudpickle==3.1.2
+
+# Additional MLflow dependencies
+psutil==7.2.2
+pyarrow==25.0.1
+tqdm==4.70.1
+
+# API testing
+pytest==9.2.0
+httpx==0.29.0
